@@ -26,5 +26,6 @@ Hatch is chock-full of nifty features and doodads.
 * [HTML5 Shiv](http://code.google.com/p/html5shiv) IE-enabling script
 * [LESS](http://lesscss.org) dynamic stylesheets for variables, mixins, nesting, and more
 * [Liquid](http://liquidmarkup.org) template language
+* [Modernizr](http://modernizr.com) to support HTML5 and CSS3 features across different browsers
 * [Normalize](http://necolas.github.io/normalize.css) for CSS normalization and resets (customized)
 * [Redcarpet](http://github.com/vmg/redcarpet) for Markdown-compatibility and rendering
