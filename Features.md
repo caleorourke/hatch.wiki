@@ -1,4 +1,4 @@
-Hatch is chock-full of nifty doodads.
+Hatch is chock-full of nifty features and core doodads.
 
 ## Features
 
