@@ -8,7 +8,7 @@ Hatch is chock-full of nifty doodads.
 * Pretty URLs
 * [Sitemap](https://help.github.com/articles/sitemaps-for-github-pages) and [Metadata](http://help.github.com/articles/repository-metadata-on-github-pages) for GitHub Pages
 * [Table of Contents](http://github.com/caleorourke/hatch/blob/gh-pages/less/plugins/sidebar.js) plugin
-* [Smooth scrolling](http://github.com/caleorourke/hatch/blob/gh-pages/less/plugins/scrolling.js) plugin
+* [Smooth Scrolling](http://github.com/caleorourke/hatch/blob/gh-pages/less/plugins/scrolling.js) plugin
 * [GitHub API](http://github.com/caleorourke/hatch/blob/gh-pages/less/plugins/payloads.js) plugin for fetching release pegs and repo stats
 * Embeddable [GitHub Gist](https://github.com/jekyll/jekyll-gist) content
 
