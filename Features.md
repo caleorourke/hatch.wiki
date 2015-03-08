@@ -1,10 +1,10 @@
-Hatch is chock-full of nifty features and core doodads.
+Hatch is chock-full of nifty features and doodads.
 
 ## Features
 
 * Fast load times
 * Responsive and mobile-friendly
-* Centralized, database-less (flat-file) [configuration](http://github.com/caleorourke/hum/blob/gh-pages/_config.yml)
+* Centralized, database-less (flat-file) [configuration](http://github.com/caleorourke/hatch/blob/gh-pages/_config.yml)
 * Pretty URLs
 * [Sitemap](https://help.github.com/articles/sitemaps-for-github-pages) and [Metadata](http://help.github.com/articles/repository-metadata-on-github-pages) for GitHub Pages
 * [Table of Contents](http://github.com/caleorourke/hatch/blob/gh-pages/less/plugins/sidebar.js) plugin
