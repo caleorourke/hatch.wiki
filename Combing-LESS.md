@@ -10,4 +10,4 @@ For example:
     $ csscomb less/buttons.less
     $ csscomb less/utilities.less
 
-**Do not try to comb all the file simultaneously by running `csscomb less/*.less`.** This will delete code completely from the LESS files.
+**Do not try to comb all the file simultaneously by running** `csscomb less/*.less`. This will delete code completely from the LESS files.
