@@ -46,16 +46,15 @@ A working environment will have two more directories: `node_modules` for Grunt a
 </pre>
 
 ## In-Production
-Below is the basic spread for site running in production.
+Below is the basic spread for sites running in production. All the other directories are either consumed or ignored.
 
 <pre>
-├─ _site
-│   └─ assets
-│   │   ├─ css
-│   │   ├─ fonts
-│   │   ├─ img
-│   │   └─ js
-└─  └─ pages
+├─ assets
+│   ├─ css
+│   ├─ fonts
+│   ├─ img
+│   └─ js
+└─ pages
 </pre>
 
 ## Directory
@@ -71,7 +70,7 @@ Here's an overview of what each directory does or contains.
 | <samp>less</samp>         | Unbundled and untranspiled LESS and JS resources |
 | <samp>node_modules</samp> | Stores packages that Grunt uses for tasks | 
 | <samp>pages</samp>        | Source for Markdown pages that are visible to users |
-| <samp>vendor</samp>       | Unbundled JS resources created by external contributors |
+| <samp>vendor</samp>       | Unminified JS resources created by external sources |
 
 ## Subdirectory
 
