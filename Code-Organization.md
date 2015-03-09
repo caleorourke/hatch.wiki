@@ -1,5 +1,5 @@
 ## Pre-Install
-Below is the basic spread for Hatch---not including `node_modules` for Grunt, `_site` for GitHub Pages, or any directories made for one-off projects.
+Below is the basic spread for Hatch (not including `node_modules` for Grunt, `_site` for GitHub Pages, or any directories made for one-off projects).
 
 <pre>
 ├─ _includes
