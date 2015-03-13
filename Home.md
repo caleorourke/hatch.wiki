@@ -6,8 +6,7 @@ A few benefits of using Hatch include:
 
 * Fast load times
 * Automated repetitive tasks
-* Responsiveness and accessibility
-* Mobile-ready views
+* Responsive, mobile-ready views
 * Table of Contents (TOC) built on-the-fly
 
 Browse each section in the sidebar to get more intimate with the innards of Hatch.
