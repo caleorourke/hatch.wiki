@@ -10,4 +10,4 @@ For example:
     $ csscomb less/layout/metabar.less
     $ csscomb less/elements/utilities.less
 
-**Do not comb stylesheets in the** `./less/mixins` **directory. This will delete any code that uses** `(@includes)` **as a reserved property.**
+**Do not comb stylesheets in the** `./less/mixins` **directory.** This will delete any code with `(@includes)` as a reserved property.
