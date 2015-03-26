@@ -1,7 +1,7 @@
 Hatch requires the minimum versions of **Node.js** and **Ruby** below. Click the links to get download and install instructions.
 
-* [Node.js 0.10.20](http://nodejs.org/download)
-* [Ruby 1.9.3](http://www.ruby-lang.org/en/installation)
+* [Node.js 0.10.20 or greater](http://nodejs.org/download)
+* [Ruby 2.0 or greater](http://www.ruby-lang.org/en/installation)
 
 ### Setup Jekyll on Windows
 
