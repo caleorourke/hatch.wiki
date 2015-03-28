@@ -2,12 +2,12 @@ The CSScomb plugin is a coding style formatter for CSS. It also works great for 
 
 Run the following command to format a specific LESS file.
 
-    $ csscomb less/[directory]/[filename].less
+    $ csscomb less/[filename].less
 
 For example:
 
-    $ csscomb less/core/base.less
-    $ csscomb less/layout/metabar.less
-    $ csscomb less/elements/utilities.less
+    $ csscomb less/base.less
+    $ csscomb less/metabar.less
+    $ csscomb less/utilities.less
 
-**Do not comb stylesheets in the** `./less/mixins` **directory.** This will delete any code with `(@includes)` as a reserved property.
+**Do not comb the** `less/mixins.less` **stylesheet.** This will delete any code with `(@includes)` as a reserved property.
