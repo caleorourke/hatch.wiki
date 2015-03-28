@@ -1,6 +1,6 @@
-The following sections are comprised of specific "how to" instructions for Hatch.
+The following sections are comprised of specific "how to" instructions for Rasp.
 
-* [How to Install Hatch](http://github.com/caleorourke/hatch/wiki/Install-Hatch)
-* [How to Configure Hatch](http://github.com/caleorourke/hatch/wiki/Configure-Hatch)
-* [How to Start Using Hatch](http://github.com/caleorourke/hatch/wiki/Start-Using-Hatch)
-* [How to Update Hatch](http://github.com/caleorourke/hatch/wiki/Update-Hatch)
+* [How to Install Rasp](http://github.com/caleorourke/rasp/wiki/Install-Rasp)
+* [How to Configure Rasp](http://github.com/caleorourke/rasp/wiki/Configure-Rasp)
+* [How to Start Using Rasp](http://github.com/caleorourke/rasp/wiki/Start-Using-Rasp)
+* [How to Update Rasp](http://github.com/caleorourke/hatch/rasp/Update-Rasp)
