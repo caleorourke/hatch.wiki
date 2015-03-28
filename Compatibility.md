@@ -1,4 +1,4 @@
-Starting from greatest to worst, Hatch works the best with the latest versions of these browsers:
+Starting from greatest to worst, Rasp works the best with the latest versions of these browsers:
 
 * Chrome
 * Firefox
@@ -15,6 +15,6 @@ Additionally, below is a comparison of each browser on different OS platforms.
 | Mac OS X    | Yes    | Yes     | -                 | Yes   | Yes    |
 | Windows     | Yes    | Yes     | Yes               | Yes   | No     |
 
-As for legacy browsers, **support is limited** to whatever the Modernizr plugin can handle.
+As for legacy browsers, **support is limited** to whatever the browser can handle.
 
 > Apple no longer provides updates for Windows-native Safari browsers. Due to major lapses in critical updates, do not use Safari on Windows.
