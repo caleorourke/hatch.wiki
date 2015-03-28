@@ -7,9 +7,9 @@ Hatch is chock-full of nifty features and doodads.
 * Centralized, database-less (flat-file) [configuration](http://github.com/caleorourke/hatch/blob/gh-pages/_config.yml)
 * Pretty URLs
 * [Sitemap](https://help.github.com/articles/sitemaps-for-github-pages) and [Metadata](http://help.github.com/articles/repository-metadata-on-github-pages) for GitHub Pages
-* [Table of Contents](http://github.com/caleorourke/hatch/blob/gh-pages/less/plugins/sidebar.js) plugin
-* [Smooth Scrolling](http://github.com/caleorourke/hatch/blob/gh-pages/less/plugins/scrolling.js) plugin
-* [GitHub API](http://github.com/caleorourke/hatch/blob/gh-pages/less/plugins/payloads.js) plugin for fetching release pegs and repo stats
+* [Table of Contents](http://github.com/caleorourke/hatch/blob/gh-pages/js/contents.js) plugin
+* [Smooth Scrolling](http://github.com/caleorourke/hatch/blob/gh-pages/js/easing.js) plugin
+* [GitHub API](http://github.com/caleorourke/hatch/blob/gh-pages/_includes/handlers/github.html) plugin for fetching release pegs and repo stats
 * ~~Embeddable [GitHub Gist](https://github.com/jekyll/jekyll-gist) content~~
 
 ## Core Environment
@@ -28,4 +28,4 @@ Hatch is chock-full of nifty features and doodads.
 * [Liquid](http://liquidmarkup.org) template language
 * ~~[Modernizr](http://modernizr.com) to support HTML5 and CSS3 features across different browsers~~
 * [Normalize](http://necolas.github.io/normalize.css) for CSS normalization and resets (customized)
-* [Redcarpet](http://github.com/vmg/redcarpet) for Markdown-compatibility and rendering
+* [Redcarpet](http://github.com/vmg/redcarpet) for Markdown rendering
