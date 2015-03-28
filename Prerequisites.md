@@ -1,4 +1,4 @@
-Hatch requires the minimum versions of **Node.js** and **Ruby** below. Click the links to get download and install instructions.
+Rasp requires the minimum versions of **Node.js** and **Ruby** below. Click the links to get download and install instructions.
 
 * [Node.js 0.10.30 or greater](http://nodejs.org/download)
 * [Ruby 2.0 or greater](http://www.ruby-lang.org/en/installation)
