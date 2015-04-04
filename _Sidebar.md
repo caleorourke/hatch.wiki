@@ -12,7 +12,7 @@
 * [Appendix](http://github.com/caleorourke/rasp/wiki/Appendix)
   * [Code Style](http://github.com/caleorourke/rasp/wiki/Code-Style)
   * [Color Palette](http://github.com/caleorourke/rasp/wiki/Color-Palette)
-  * [Comb LESS/CSS](https://github.com/caleorourke/rasp/wiki/Comb-LESS)
+  * [CombCSS](https://github.com/caleorourke/rasp/wiki/CombCSS)
   * [DOM Elements](http://github.com/caleorourke/rasp/wiki/DOM-Elements)
   * [Metadata](http://github.com/caleorourke/rasp/wiki/Metadata)
   * [Useful Resources](http://github.com/caleorourke/rasp/wiki/Useful-Resources)
