@@ -16,4 +16,4 @@
   * [DOM Elements](http://github.com/caleorourke/rasp/wiki/DOM-Elements)
   * [Metadata](http://github.com/caleorourke/rasp/wiki/Metadata)
   * [Useful Resources](http://github.com/caleorourke/rasp/wiki/Useful-Resources)
-* [Cheatsheet](http://github.com/caleorourke/hum/rasp/Cheatsheet)
+* [Cheatsheet](http://github.com/caleorourke/rasp/wiki/Cheatsheet)
