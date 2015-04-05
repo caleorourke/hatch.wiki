@@ -10,7 +10,6 @@ Rasp is chock-full of nifty features and doodads.
 * [Table of Contents](http://github.com/caleorourke/rasp/blob/gh-pages/js/contents.js) plugin
 * [Smooth Scrolling](http://github.com/caleorourke/rasp/blob/gh-pages/js/easing.js) plugin
 * [GitHub API](http://github.com/caleorourke/rasp/blob/gh-pages/_includes/handlers/github.html) plugin for fetching release pegs and repo stats
-* ~~Embeddable [GitHub Gist](https://github.com/jekyll/jekyll-gist) content~~
 
 ## Core Environment
 
@@ -26,6 +25,5 @@ Rasp is chock-full of nifty features and doodads.
 * [HTML5 Shiv](http://code.google.com/p/html5shiv) IE-enabling script
 * [LESS](http://lesscss.org) dynamic stylesheets for variables, mixins, styling, and more
 * [Liquid](http://liquidmarkup.org) template language
-* ~~[Modernizr](http://modernizr.com) to support HTML5 and CSS3 features across different browsers~~
 * [Normalize](http://necolas.github.io/normalize.css) for CSS normalization and resets (customized)
 * [Redcarpet](http://github.com/vmg/redcarpet) for Markdown rendering
