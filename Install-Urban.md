@@ -6,20 +6,20 @@
     $ ruby -v
     ~~~
 
-2. Clone Urban from GitHub and go into its directory (~5 sec.)
+2. Clone Urban from GitHub and go into its directory (~5s)
 
     ~~~
     $ git clone -o master https://github.com/caleorourke/urban.git
     $ cd urban
     ~~~
 
-3. Install Grunt and dev dependencies for Node.js (~10 sec.)
+3. Install Grunt and dev dependencies for Node.js (~10s)
 
     ~~~
     $ [sudo] npm install
     ~~~
 
-4. Install Jekyll and other runtime dependencies (~20 sec.)
+4. Install Jekyll and other runtime dependencies (~45s)
 
     ~~~
     $ [sudo] grunt install
