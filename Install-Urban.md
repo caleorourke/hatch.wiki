@@ -19,7 +19,7 @@
     $ [sudo] npm install
     ~~~
 
-4. Install Jekyll and other runtime dependencies (~45s)
+4. Install Jekyll and other runtime dependencies (~40s)
 
     ~~~
     $ [sudo] grunt install
