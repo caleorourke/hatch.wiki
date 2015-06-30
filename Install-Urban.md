@@ -6,14 +6,14 @@
     $ ruby -v
     ~~~
 
-2. Clone hum from GitHub and go into its directory (~5 sec.)
+2. Clone Urban from GitHub and go into its directory (~5 sec.)
 
     ~~~
-    $ git clone -o master https://github.com/caleorourke/rasp.git
-    $ cd hum
+    $ git clone -o master https://github.com/caleorourke/urban.git
+    $ cd urban
     ~~~
 
-3. Install Grunt and the dev dependencies for Node.js (~10 sec.)
+3. Install Grunt and dev dependencies for Node.js (~10 sec.)
 
     ~~~
     $ [sudo] npm install
