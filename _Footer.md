@@ -1,1 +1,0 @@
-Code and documentation licensed under the terms of the MIT license. By contributing to any project, you're allowing us to distribute your contribution under the terms of this license.
