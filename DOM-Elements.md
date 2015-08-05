@@ -2,6 +2,6 @@ Several DOM elements are lodged within JS and rendered on the landing page. The 
 
 | Name                      | Purpose                                                |
 | ------------------------- | ------------------------------------------------------ |
-| <samp>#js-github-contributors</samp> | Total number of contributors for a single repo         |
-| <samp>#js-github-stargazers</samp>   | Total number of stargazers for a single repo           |
-| <samp>#js-github-version</samp>      | Version number of the last pegged released             |
+| `#js-github-contributors` | Total number of contributors for a single repo         |
+| `#js-github-stargazers`   | Total number of stargazers for a single repo           |
+| `#js-github-version`      | Version number of the last pegged released             |
