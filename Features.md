@@ -1,15 +1,15 @@
-Rasp is chock-full of nifty features and doodads.
+Hatch is chock-full of nifty features and doodads.
 
 ## Features
 
 * Fast load times
 * Responsive and mobile-friendly
-* Centralized, database-less (flat-file) [configuration](http://github.com/caleorourke/rasp/blob/gh-pages/_config.yml)
+* Centralized, database-less (flat-file) [configuration](http://github.com/caleorourke/hatch/blob/gh-pages/_config.yml)
 * Pretty URLs
 * [Sitemap](https://help.github.com/articles/sitemaps-for-github-pages) and [Metadata](http://help.github.com/articles/repository-metadata-on-github-pages) for GitHub Pages
-* [Table of Contents](http://github.com/caleorourke/rasp/blob/gh-pages/js/contents.js) plugin
-* [Smooth Scrolling](http://github.com/caleorourke/rasp/blob/gh-pages/js/easing.js) plugin
-* [GitHub API](http://github.com/caleorourke/rasp/blob/gh-pages/_includes/handlers/github.html) plugin for fetching release pegs and repo stats
+* [Table of Contents](http://github.com/caleorourke/hatch/blob/gh-pages/js/contents.js) plugin
+* [Smooth Scrolling](http://github.com/caleorourke/hatch/blob/gh-pages/js/easing.js) plugin
+* [GitHub API](http://github.com/caleorourke/hatch/blob/gh-pages/_includes/handlers/github.html) plugin for fetching release pegs and repo stats
 
 ## Core Environment
 
@@ -25,5 +25,5 @@ Rasp is chock-full of nifty features and doodads.
 * [HTML5 Shiv](http://code.google.com/p/html5shiv) IE-enabling script
 * [LESS](http://lesscss.org) dynamic stylesheets for variables, mixins, styling, and more
 * [Liquid](http://liquidmarkup.org) template language
-* [Normalize](http://necolas.github.io/normalize.css) for CSS normalization and resets (customized)
+* [Normalize](http://necolas.github.io/normalize.css) for CSS normalization and resets
 * [Redcarpet](http://github.com/vmg/redcarpet) for Markdown rendering
