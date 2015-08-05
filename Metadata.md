@@ -4,9 +4,9 @@ Below is a list of metadata tags we use.
 
 | Metadata Tags                 | Example |
 | ----------------------------- | ------- |
-| `site.github.issues_url`      | http://github.com/caleorourke/rasp/issues |
+| `site.github.issues_url`      | http://github.com/caleorourke/hatch/issues |
 | `site.github.owner_url`       | http://github.com/caleorourke |
-| `site.github.project_tagline` | A discount Bootstrap for publishing technical docs on GitHub |
-| `site.github.project_title`   | rasp |
-| `site.github.repository_url`  | http://github.com/caleorourke/rasp |
-| `site.github.url`             | http://caleorourke.github.io/rasp |
+| `site.github.project_tagline` | A discount LESS framework for publishing content on GitHub |
+| `site.github.project_title`   | hatch |
+| `site.github.repository_url`  | http://github.com/caleorourke/hatch |
+| `site.github.url`             | http://caleorourke.github.io/hatch |
