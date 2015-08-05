@@ -1,9 +1,9 @@
-Urban requires the minimum versions of **Node.js** and **Ruby** below. Click the links to get download and install instructions.
+Hatch requires the minimum versions of **Node.js** and **Ruby** below. Click the links to get download and install instructions.
 
-* [Node.js 0.10.30 or greater](http://nodejs.org/download)
-* [Ruby 2.0 or greater](http://www.ruby-lang.org/en/installation)
+* [Node.js 0.10.30](http://nodejs.org/download)
+* [Ruby 2.0](http://www.ruby-lang.org/en/installation)
 
-> If you have Ruby, but aren’t sure which version, run `ruby -v`. For Node.js, run `node --version`.
+> If you have Ruby, but aren’t sure which version, run `ruby -v`. Run `node --version` to see your Node.js version.
 
 [Travis CI](http://travis-ci.org) runs routine tests against the following Ruby versions:
 
