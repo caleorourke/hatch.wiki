@@ -1,4 +1,4 @@
-Starting from greatest to worst, Urban works the best with the latest versions of these browsers:
+Starting from greatest to worst, Hatch works the best with the latest versions of these browsers:
 
 * Chrome
 * Firefox
