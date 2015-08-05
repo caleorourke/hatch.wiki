@@ -12,30 +12,39 @@ The `_config.yml` is a [YAML](http://en.m.wikipedia.org/wiki/YAML) file for stor
 # ==============================
 
 github:
-    title:      My Project
-    tagline:    Project Documentation for Acme Corp.
-    owner:      Acme Corp.
-    license:    MIT
+  title:        Hatch
+  tagline:      Product Documentation
+  owner:        Fictitious Corp.
+  license:      MIT
+  user:
+    name:       caleorourke
+    repo:       hatch
 ~~~
 
 > Use spaces to separate content. Do not use tabs.
 
-## Social
+## Server
 
-1. Scroll down to the second group of setting labeled `Social`.
-2. Fill in each field with details about your social network.
+1. Scroll down to the group of setting labeled `Server`.
+2. Fill in each field with details about your baseurl (i.e. the name of your GitHub repo).
 
 ~~~yaml
 # ==============================
-# Social
+# Server
 # ==============================
 
-freenode:       acmecorp
-twitter:
-    handle:     acmecorp
-    hashtags:   "project,docs"
-    text:       "Read My Project, the latest Project Documentation from Acme Corp."
-keywords:       "boilerplate,css,feo,framework,github,github pages,html5,IBM,jekyll,liquid,markdown,one-page,redcarpet,softlayer"
+baseurl:        /hatch
+permalink:      pretty
+exclude:        [".csscomb.json",
+                 ".gitignore",
+                 "CONTRIBUTING.md",
+                 "Gruntfile.js",
+                 "js",
+                 "less",
+                 "node_modules",
+                 "package.json"]
+gems:
+  - jekyll-sitemap
 ~~~
 
 > Wrap words in quotes wherever commas are used.
