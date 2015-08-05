@@ -1,4 +1,4 @@
-Below are a few issues and solutions/workarounds we came across during development.
+Below are a number of issues and solutions/workarounds that were uncovered during development.
 
 #### "libiconv is missing" on Mac OSX
 
