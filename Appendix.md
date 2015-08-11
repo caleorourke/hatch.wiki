@@ -1,6 +1,6 @@
 The following sections are comprised on nonspecific information written during development.
 
-[Code Styles](http://github.com/caleorourke/hatch/wiki/Code-Styles)<br>
+[Code Style](http://github.com/caleorourke/hatch/wiki/Code-Style)<br>
 [Color Palette](http://github.com/caleorourke/hatch/wiki/Color-Palette)<br>
 [DOM Elements](http://github.com/caleorourke/hatch/wiki/DOM-Elements)<br>
 [LESS Styles](http://github.com/caleorourke/hatch/wiki/LESS-Styles)<br>
