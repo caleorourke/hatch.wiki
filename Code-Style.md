@@ -22,7 +22,7 @@ Sublime Text users can configure these settings manually by opening `Preferences
 
 ## Comb LESS/CSS
 
-You can standardize the order of properties in any LESS file by running `combcss`. See [Comb LESS/CSS](https://github.com/caleorourke/hum/wiki/Comb-LESS) for instructions on how to run this task.
+You can standardize the order of properties in any LESS file by running `combcss`. See [Comb LESS/CSS](https://github.com/caleorourke/hatch/wiki/Comb-LESS) for instructions on how to run this task.
 
 ## Sublime Packages
 
